@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "This version is broken";
+    cout << "Cannon feature Branch Activate!";
     return 0;
 }
