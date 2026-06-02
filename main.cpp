@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "Cannon Game Started";
+    cout << "This version is broken";
     return 0;
 }
